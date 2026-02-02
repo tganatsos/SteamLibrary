@@ -1,0 +1,145 @@
+/* src/App.css */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Centered layout used for loading/error states */
+.app--center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app__status {
+  font-size: 1.1rem;
+  color: #9ca3af;
+  /* gray-400 */
+}
+
+.app__error {
+  background-color: #1f2937;
+  padding: 1.5rem 2rem;
+  border-radius: 0.75rem;
+  border: 1px solid #b91c1c;
+  color: #fecaca;
+}
+
+/* Header */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #0f172a;
+  /* slate-900 */
+  border-bottom: 1px solid #1f2937;
+}
+
+.header__title {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.header__subtitle {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+/* Filters */
+
+.filters {
+  display: flex;
+  gap: 1rem;
+  padding: 0.75rem 2rem;
+  background-color: #020617;
+  border-bottom: 1px solid #1f2937;
+}
+
+.filters__search,
+.filters__sort {
+  font-size: 0.95rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #4b5563;
+  background-color: #020617;
+  color: #e5e7eb;
+}
+
+.filters__search:focus,
+.filters__sort:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+/* Buttons */
+
+.button {
+  font-size: 0.95rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+}
+
+.button--primary {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.button--primary:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* Game grid */
+
+.grid {
+  flex: 1;
+  padding: 1rem 2rem 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.grid--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Game card */
+
+.card {
+  background-color: #020617;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  border: 1px solid #1f2937;
+  display: flex;
+  flex-direction: column;
+}
+
+.card__image {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.card__body {
+  padding: 0.75rem 0.9rem 1rem;
+}
+
+.card__title {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+}
+
+.card__meta {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #9ca3af;
+}

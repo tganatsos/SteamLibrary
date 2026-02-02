@@ -1,0 +1,90 @@
+# =====================================
+# Secrets / environment variables
+# =====================================
+.env
+.env.*
+!.env.example
+
+# If you keep env files inside folders too
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+
+# =====================================
+# Python (backend)
+# =====================================
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =====================================
+# Node / Vite (frontend)
+# =====================================
+node_modules/
+**/node_modules/
+
+dist/
+**/dist/
+
+.vite/
+**/.vite/
+
+# Optional: other common frontend outputs
+build/
+**/build/
+coverage/
+**/coverage/
+
+# =====================================
+# Logs
+# =====================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =====================================
+# OS / editor junk
+# =====================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+.vscode/
+!.vscode/extensions.json
+.idea/
+
+# =====================================
+# Optional: generated data files (only if your /data is runtime output)
+# Comment these out if /data contains important source files you want in Git
+# =====================================
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*.json
+data/*.csv
